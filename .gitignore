@@ -1,0 +1,17 @@
+# Simulation results (these get huge)
+*.raw
+
+# Run logs
+*.log
+
+# Netlist generated from your schematic
+*.net
+
+# Other generated or temporary files
+*.db
+*.fft
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db.log
